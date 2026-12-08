@@ -43,7 +43,7 @@ Locally, coverage needs Xdebug. CI runs the tests through the shared reusable wo
 
 - PHP CS Fixer uses `konradmichalik/php-cs-fixer-preset` (`.php-cs-fixer.php`), including file headers from `composer.json` and this package's own `DocBlockHeaderFixer`
 - PHPStan level 8 over `src/` and `tests/src/`, with the Symfony and PHPUnit extensions
-- Rector with `LevelSetList::UP_TO_PHP_82`, PHP 8.2 target, over `src/` and `tests/`
+- Rector with the PHP set derived from `require.php` (PHP 8.2 target), over `src/` and `tests/`
 - EditorConfig is enforced through `ec` (`.editorconfig`)
 - Every PHP file declares `declare(strict_types=1);`
 - If an option or behavior of the fixer changes, update `docs/configuration.md` and `docs/usage.md`
