@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
-_commit: 0.1.0
+_commit: 0.1.2
 _src_path: git@github.com:konradmichalik/php-package-template.git
 author_email: hej@konradmichalik.dev
 author_name: Konrad Michalik
@@ -9,6 +9,7 @@ copyright_year: 2026
 description: This package contains a PHP-CS-Fixer rule to automatically fix the class
     header regarding PHP DocBlocks.
 license: GPL-3.0-or-later
+maintainer: konradmichalik
 own_tests: false
 package_name: php-doc-block-header-fixer
 php_max: '8.6'
