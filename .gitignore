@@ -1,8 +1,9 @@
-/.idea
-/vendor
-/.php-cs-fixer.cache
-/.phpunit.result.cache
-/.build
+.build/
+.idea/
+.php-cs-fixer.cache
+.phpunit.result.cache
+vendor/
+.DS_Store
 /coverage-report
 /php-cs-fixer.xml
 /phpstan.xml

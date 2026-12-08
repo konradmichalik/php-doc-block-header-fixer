@@ -1,20 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
-         displayDetailsOnTestsThatTriggerWarnings="true"
-         displayDetailsOnTestsThatTriggerNotices="true"
-         displayDetailsOnSkippedTests="true"
          bootstrap="vendor/autoload.php"
+         cacheDirectory=".build/phpunit.cache"
          colors="true"
+         displayDetailsOnTestsThatTriggerDeprecations="true"
+         displayDetailsOnTestsThatTriggerNotices="true"
+         displayDetailsOnTestsThatTriggerWarnings="true"
+         displayDetailsOnSkippedTests="true"
+         failOnDeprecation="true"
+         failOnNotice="true"
          failOnRisky="true"
          failOnWarning="true"
+         beStrictAboutOutputDuringTests="true"
 >
     <php>
         <env name="COLUMNS" value="300" />
     </php>
     <testsuites>
-        <testsuite name="tests">
-            <directory>tests/src</directory>
+        <testsuite name="php-doc-block-header-fixer">
+            <directory>tests</directory>
         </testsuite>
     </testsuites>
     <coverage>
@@ -24,9 +29,6 @@
             <text outputFile="php://stdout" showOnlySummary="true"/>
         </report>
     </coverage>
-    <logging>
-        <junit outputFile=".build/coverage/junit.xml"/>
-    </logging>
     <source>
         <include>
             <directory>src</directory>
