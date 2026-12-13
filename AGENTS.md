@@ -37,7 +37,7 @@ composer test            # phpunit without coverage
 composer test:coverage   # XDEBUG_MODE=coverage phpunit, reports to .build/coverage/
 ```
 
-Locally, coverage needs Xdebug. CI runs the tests through the shared reusable workflow `tests-php.yml` on PHP 8.2, 8.3, 8.4, 8.5 and 8.6, and lint plus static analysis through the shared `cgl.yml`. Both are thin wrappers, there is no inline CI logic here.
+Locally, coverage needs Xdebug. CI runs the tests through the shared reusable workflow `tests-php.yml` on PHP 8.2, 8.3, 8.4, 8.5 and 8.6, lint plus static analysis through the shared `cgl.yml`, and the documentation check (repo-docs `check-docs` and markdownlint) through the shared `docs.yml`. All three are thin wrappers, there is no inline CI logic here.
 
 ## Code style and static analysis
 
@@ -46,7 +46,7 @@ Locally, coverage needs Xdebug. CI runs the tests through the shared reusable wo
 - Rector with the PHP set derived from `require.php` (PHP 8.2 target), over `src/` and `tests/`
 - EditorConfig is enforced through `ec` (`.editorconfig`)
 - Every PHP file declares `declare(strict_types=1);`
-- If an option or behavior of the fixer changes, update the matching `docs/` chapter (`usage.md`, `configuration.md`, `background.md`) in the same pull request
+- If an option or behavior of the fixer changes, update the affected chapter (see `docs/README.md`) in the same pull request
 
 ## Git workflow
 

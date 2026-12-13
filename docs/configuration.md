@@ -1,6 +1,6 @@
 # Configuration
 
-Every option the rule `KonradMichalik/docblock_header_comment` accepts, whichever of the three ways from [Usage](usage.md) builds it. `DocBlockHeader::create()` and `::fromComposer()` take the same options as named parameters.
+Every option the rule `KonradMichalik/docblock_header_comment` accepts, whichever of the three ways from [Usage](usage.md) builds it.
 
 | Option | Builder parameter | Type | Default | Effect |
 | --- | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ By default a configured tag is enforced: an existing occurrence is rewritten to 
 
 With `true` (the default), everything the configuration does not mention is kept: descriptions, other annotations, ordering. The configured annotations themselves are still enforced, unless their strategy is `append`.
 
-An annotation sitting on the opening (`/**`) or closing (`*/`) line of an existing multi-line DocBlock is left alone, since rewriting it would take the delimiter with it. A single-line DocBlock such as `/** Handles requests. */` is expanded first, so its content is kept and enforced like any other line.
+An annotation sitting on the opening (`/**`) or closing (`*/`) line of an existing multi-line DocBlock is left alone, since rewriting it would take the delimiter with it, and the configured tag is added again below, so the tag appears twice. A single-line DocBlock such as `/** Handles requests. */` is expanded first, so its content is kept and enforced like any other line.
 
 > [!WARNING]
 > With `false`, every tag the configuration does not name is lost, including tags that static analysis depends on, such as `@template`, `@extends` and `@implements`.

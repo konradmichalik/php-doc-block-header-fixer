@@ -19,7 +19,7 @@ PHP-CS-Fixer ships rules for DocBlock content and spacing, but none of them add 
 - [**Composer autodiscovery**](docs/usage.md#read-authors-and-licence-from-composerjson): `fromComposer()` reads authors and licence straight from `composer.json`, so the header never drifts from the package metadata
 - [**Preserves existing DocBlocks**](docs/configuration.md#preserve_existing): descriptions, other tags and ordering survive; only the configured annotations are enforced
 - [**Structure name summaries**](docs/configuration.md#add_structure_name): optionally prepend the class, interface, trait or enum name as the DocBlock's first line, with stale-name replacement on rename
-- [**PHP-CS-Fixer compatible**](docs/background.md#interplay-with-other-fixers): avoids conflicts with `phpdoc_no_package`, `phpdoc_separation` and `no_blank_lines_after_phpdoc`
+- **PHP-CS-Fixer compatible**: avoids conflicts with `phpdoc_no_package`, `phpdoc_separation` and `no_blank_lines_after_phpdoc`
 
 ## 🔥 Installation
 
@@ -50,9 +50,9 @@ return (new PhpCsFixer\Config())
     ->registerCustomFixers([
         new KonradMichalik\PhpDocBlockHeaderFixer\Rules\DocBlockHeaderFixer(),
     ])
-    ->setRules([
+    ->setRules(
         KonradMichalik\PhpDocBlockHeaderFixer\Generators\DocBlockHeader::fromComposer(addStructureName: true)->toArray(),
-    ])
+    )
 ;
 ```
 
@@ -79,7 +79,7 @@ The same happens for interfaces, traits and enums. See [Usage](docs/usage.md) fo
 | Chapter | What's inside |
 | --- | --- |
 | [Usage](docs/usage.md) | Configuring the rule as a plain array, with the builder, or from `composer.json` |
-| [Configuration](docs/configuration.md) | All six options with type, default, builder parameter and example |
+| [Configuration](docs/configuration.md) | All options with type, default, builder parameter and example |
 | [Background](docs/background.md) | Interplay with `general_phpdoc_annotation_remove` and the file-header limitation |
 
 ## 🧑‍💻 Contributing

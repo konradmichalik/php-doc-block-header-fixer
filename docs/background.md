@@ -15,7 +15,7 @@ Drop the tag from one of the two rules.
 
 ## Known limitations
 
-A DocBlock at the top of a file counts as the class DocBlock when nothing but whitespace separates it from the class. The two cannot be told apart, so the configured annotations are enforced inside the header. With `'license' => 'MIT'`, the `@license proprietary` below is rewritten to `@license MIT`:
+A DocBlock at the top of a file counts as the class DocBlock when only whitespace, comments, attributes or modifiers (`final`, `abstract`, `readonly`) separate it from the class. The two cannot be told apart, so the configured annotations are enforced inside the header. With `'license' => 'MIT'`, the `@license proprietary` below is rewritten to `@license MIT`:
 
 ```php
 <?php
