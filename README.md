@@ -16,7 +16,7 @@ PHP-CS-Fixer ships rules for DocBlock content and spacing, but none of them add 
 ## ✨ Features
 
 - [**Configurable annotations**](docs/configuration.md): add any tag (`@author`, `@license`, `@template`, `@phpstan-type`, …), each enforced or appended independently
-- [**Composer autodiscovery**](docs/usage.md#fromcomposer): `fromComposer()` reads authors and licence straight from `composer.json`, so the header never drifts from the package metadata
+- [**Composer autodiscovery**](docs/usage.md#read-authors-and-licence-from-composerjson): `fromComposer()` reads authors and licence straight from `composer.json`, so the header never drifts from the package metadata
 - **Preserves existing DocBlocks**: descriptions, other tags and ordering survive; only the configured annotations are enforced
 - [**Structure name summaries**](docs/configuration.md#add_structure_name): optionally prepend the class, interface, trait or enum name as the DocBlock's first line, with stale-name replacement on rename
 - **PHP-CS-Fixer compatible**: avoids conflicts with `phpdoc_no_package`, `phpdoc_separation` and `no_blank_lines_after_phpdoc`
