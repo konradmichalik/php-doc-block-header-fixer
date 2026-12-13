@@ -16,7 +16,7 @@ A PHP CS Fixer custom rule library. It provides the `DocBlockHeaderFixer` rule, 
 - `src/Service/`: `AnnotationService`, `ComposerService`
 - `src/Enum/Separate.php`: blank-line separation options
 - `tests/src/`: PHPUnit tests mirroring `src/` (namespace `KonradMichalik\PhpDocBlockHeaderFixer\Tests\`)
-- `docs/`: `configuration.md` and `usage.md`
+- `docs/`: user documentation, indexed by `docs/README.md`
 
 The fixer works on PHP CS Fixer's token system (`PhpCsFixer\Tokenizer\Tokens`). It merges into an existing DocBlock, replaces it, or inserts a new one. Options: `annotations`, `preserve_existing`, `separate`, `add_structure_name`, `replace_stale_structure_name`, `ensure_spacing`.
 
@@ -46,7 +46,7 @@ Locally, coverage needs Xdebug. CI runs the tests through the shared reusable wo
 - Rector with the PHP set derived from `require.php` (PHP 8.2 target), over `src/` and `tests/`
 - EditorConfig is enforced through `ec` (`.editorconfig`)
 - Every PHP file declares `declare(strict_types=1);`
-- If an option or behavior of the fixer changes, update `docs/configuration.md` and `docs/usage.md`
+- If an option or behavior of the fixer changes, update the matching `docs/` chapter (`usage.md`, `configuration.md`, `background.md`) in the same pull request
 
 ## Git workflow
 

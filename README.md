@@ -17,9 +17,9 @@ PHP-CS-Fixer ships rules for DocBlock content and spacing, but none of them add 
 
 - [**Configurable annotations**](docs/configuration.md): add any tag (`@author`, `@license`, `@template`, `@phpstan-type`, …), each enforced or appended independently
 - [**Composer autodiscovery**](docs/usage.md#read-authors-and-licence-from-composerjson): `fromComposer()` reads authors and licence straight from `composer.json`, so the header never drifts from the package metadata
-- **Preserves existing DocBlocks**: descriptions, other tags and ordering survive; only the configured annotations are enforced
+- [**Preserves existing DocBlocks**](docs/configuration.md#preserve_existing): descriptions, other tags and ordering survive; only the configured annotations are enforced
 - [**Structure name summaries**](docs/configuration.md#add_structure_name): optionally prepend the class, interface, trait or enum name as the DocBlock's first line, with stale-name replacement on rename
-- **PHP-CS-Fixer compatible**: avoids conflicts with `phpdoc_no_package`, `phpdoc_separation` and `no_blank_lines_after_phpdoc`
+- [**PHP-CS-Fixer compatible**](docs/background.md#interplay-with-other-fixers): avoids conflicts with `phpdoc_no_package`, `phpdoc_separation` and `no_blank_lines_after_phpdoc`
 
 ## 🔥 Installation
 
@@ -56,30 +56,19 @@ return (new PhpCsFixer\Config())
 ;
 ```
 
-Running `php-cs-fixer fix` now turns
-
-```php
-<?php
-
-class MyClass
-{
-    public function myMethod(): void {}
-}
-```
-
-into
+`php-cs-fixer fix` now gives a class without a DocBlock this header:
 
 ```php
 <?php
 /**
- * MyClass.
+ * InvoiceRepository.
  *
  * @author Jane Doe <jane@example.com>
  * @license MIT
  */
-class MyClass
+final class InvoiceRepository
 {
-    public function myMethod(): void {}
+    public function findOpen(): array { return []; }
 }
 ```
 
@@ -87,11 +76,11 @@ The same happens for interfaces, traits and enums. See [Usage](docs/usage.md) fo
 
 ## 📚 Documentation
 
-| Topic | What's inside |
-|-------|---------------|
-| [Usage](docs/usage.md) | Registering the fixer: plain array, object-oriented builder, and `fromComposer()` autodiscovery |
-| [Configuration](docs/configuration.md) | Every option with its type, default and effect |
-| [Background](docs/background.md) | Interplay with other fixers and known limitations |
+| Chapter | What's inside |
+| --- | --- |
+| [Usage](docs/usage.md) | Configuring the rule as a plain array, with the builder, or from `composer.json` |
+| [Configuration](docs/configuration.md) | All six options with type, default, builder parameter and example |
+| [Background](docs/background.md) | Interplay with `general_phpdoc_annotation_remove` and the file-header limitation |
 
 ## 🧑‍💻 Contributing
 

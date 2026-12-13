@@ -70,6 +70,8 @@ open .build/coverage/html/index.html
 
 After completing your work, **open a pull request** and provide a description of your changes. Ideally, your PR should reference an issue that explains the problem you are addressing.
 
+When behaviour changes, update the affected [documentation](docs/README.md) in the same pull request.
+
 All mentioned code quality tools will run automatically on every pull request for all supported PHP versions. For more details, see the relevant [workflows][1].
 
 [1]: .github/workflows
