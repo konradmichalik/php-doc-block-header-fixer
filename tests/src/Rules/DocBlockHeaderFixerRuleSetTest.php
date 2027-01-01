@@ -33,9 +33,9 @@ use SplFileInfo;
  */
 final class DocBlockHeaderFixerRuleSetTest extends TestCase
 {
-    private const ANNOTATIONS = ['author' => 'Konrad <k@x.de>', 'license' => 'MIT'];
+    private const array ANNOTATIONS = ['author' => 'Konrad <k@x.de>', 'license' => 'MIT'];
 
-    private const DOCBLOCK = "/**\n * @author Konrad <k@x.de>\n * @license MIT\n */";
+    private const string DOCBLOCK = "/**\n * @author Konrad <k@x.de>\n * @license MIT\n */";
 
     /**
      * @return iterable<string, array{string}>
