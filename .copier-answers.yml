@@ -13,7 +13,7 @@ maintainer: konradmichalik
 own_tests: false
 package_name: php-doc-block-header-fixer
 php_max: '8.6'
-php_min: '8.2'
+php_min: '8.3'
 php_namespace: KonradMichalik\PhpDocBlockHeaderFixer
 rector: true
 vendor: konradmichalik
