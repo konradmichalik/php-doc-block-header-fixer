@@ -841,7 +841,6 @@ final class DocBlockHeaderFixerTest extends TestCase
         self::assertStringContainsString('@author John Doe', $tokens[$result]->getContent());
     }
 
-    #[\PHPUnit\Framework\Attributes\RequiresPhp('>= 8.2')]
     public function testLocateDeclarationStartWithReadonlyModifier(): void
     {
         $code = '<?php readonly class Foo {}';
@@ -864,7 +863,6 @@ final class DocBlockHeaderFixerTest extends TestCase
         self::assertSame(1, $result);
     }
 
-    #[\PHPUnit\Framework\Attributes\RequiresPhp('>= 8.2')]
     public function testLocateDeclarationStartWithFinalReadonlyModifiers(): void
     {
         $code = '<?php final readonly class Foo {}';
@@ -887,7 +885,6 @@ final class DocBlockHeaderFixerTest extends TestCase
         self::assertSame(1, $result);
     }
 
-    #[\PHPUnit\Framework\Attributes\RequiresPhp('>= 8.2')]
     public function testApplyFixAddsDocBlockToFinalReadonlyClass(): void
     {
         $code = '<?php final readonly class Foo {}';
@@ -1404,7 +1401,6 @@ final class DocBlockHeaderFixerTest extends TestCase
         self::assertTrue($result);
     }
 
-    #[\PHPUnit\Framework\Attributes\RequiresPhp('>= 8.3')]
     public function testLocateDeclarationAnonymousWithReadonlyModifier(): void
     {
         $code = '<?php $obj = new readonly class {};';
@@ -1427,7 +1423,6 @@ final class DocBlockHeaderFixerTest extends TestCase
         self::assertTrue($result);
     }
 
-    #[\PHPUnit\Framework\Attributes\RequiresPhp('>= 8.3')]
     public function testSkipsAnonymousClassWithReadonlyModifier(): void
     {
         $code = '<?php $obj = new readonly class {};';
@@ -1676,7 +1671,6 @@ final class DocBlockHeaderFixerTest extends TestCase
         ];
     }
 
-    #[\PHPUnit\Framework\Attributes\RequiresPhp('>= 8.3')]
     public function testFixLeavesAnonymousReadonlyClassWithDocBlockUntouched(): void
     {
         $code = "<?php\n\$object = new /** @internal */ readonly class {};\n";
