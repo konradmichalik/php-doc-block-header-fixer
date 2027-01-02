@@ -33,9 +33,9 @@ use function sprintf;
  */
 final class AnnotationService
 {
-    public const STRATEGY_ENFORCE = 'enforce';
+    public const string STRATEGY_ENFORCE = 'enforce';
 
-    public const STRATEGY_APPEND = 'append';
+    public const string STRATEGY_APPEND = 'append';
 
     /**
      * Validates annotation tags and values and casts numeric values to strings.

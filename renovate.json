@@ -4,6 +4,6 @@
 		"github>konradmichalik/renovate-config"
 	],
 	"constraints": {
-		"php": ">=8.2"
+		"php": ">=8.3"
 	}
 }
